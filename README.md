@@ -1,2 +1,2 @@
 # Rock-Paper-Scissor
-This is a mini game made with Python
+This is a simple mini game made with Python.
